@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* El resto de tus estilos personales abajo */
+body {
+  background-color: #1e2124;
+  color: white;
+}
+
+/* Reinicio y configuración base del viewport */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; /* Evita scrolls dobles en el body */
+  background-color: #1e2124; /* Color de fondo por defecto del diseño */
+  color: #ffffff;
+  font-family: 'Inter', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root {
+  color-scheme: dark; /* Ayuda con el renderizado nativo en oscuro */
+}
+
+/* Personalización de scrollbars para el look Dark, útil para el Sidebar y el MainContent */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e2124;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3e4248;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4e525a;
+}

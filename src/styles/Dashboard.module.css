@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #1e2124;
+}
+
+.layoutBody {
+  display: flex;
+  flex: 1; /* Ocupa todo el espacio restante debajo del header */
+  overflow: hidden; /* Evita que el contenedor padre scrollee */
+}
+
+/* Opcional: Si quieres un borde sutil entre sidebar y contenido */
+.layoutBody > aside {
+  border-right: 1px solid #2f3338;
+}
+
+/* Transición suave para cambios de contenido */
+.fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
